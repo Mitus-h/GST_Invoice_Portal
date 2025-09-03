@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+         
+     <!-- web.xml -->
+	<session-config>
+	    <session-timeout>10</session-timeout> <!-- Timeout in minutes -->
+	</session-config>
+	     
+         
+     <servlet>
+     <servlet-name>SubmitServlet</servlet-name>
+     <servlet-class>com.servlets.SubmitServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     <servlet-name>SubmitServlet</servlet-name>
+     <url-pattern>/SubmitServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     <servlet-name>OracleTestServlet</servlet-name>
+     <servlet-class>com.servlets.OracleTestServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     <servlet-name>OracleTestServlet</servlet-name>
+     <url-pattern>/testdb</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     <servlet-name>OTPVerifyServlet</servlet-name>
+     <servlet-class>com.servlets.OTPVerifyServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     <servlet-name>OTPVerifyServlet</servlet-name>
+     <url-pattern>/OTPVerifyServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     <servlet-name>ResendOTPServlet</servlet-name>
+     <servlet-class>com.servlets.ResendOTPServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     <servlet-name>ResendOTPServlet</servlet-name>
+     <url-pattern>/ResendOTPServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     <servlet-name>LogoutServlet</servlet-name>
+     <servlet-class>com.servlets.LogoutServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     <servlet-name>LogoutServlet</servlet-name>
+     <url-pattern>/logout</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+    <servlet-name>FetchGSTINServlet</servlet-name>
+    <servlet-class>com.servlets.FetchGSTINServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+    <servlet-name>FetchGSTINServlet</servlet-name>
+    <url-pattern>/FetchGSTINServlet</url-pattern>
+	</servlet-mapping>
+     
+     
+    <servlet>
+    <servlet-name>DownloadServlet</servlet-name>
+    <servlet-class>com.servlets.DownloadServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+    <servlet-name>DownloadServlet</servlet-name>
+    <url-pattern>/DownloadServlet</url-pattern>
+	</servlet-mapping>
+
+     
+     
+	<welcome-file-list>
+	
+	<welcome-file>home.jsp</welcome-file>
+	
+	</welcome-file-list>	
+</web-app>
